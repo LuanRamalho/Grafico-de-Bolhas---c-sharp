@@ -1,0 +1,14 @@
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Gráfico de Bolhas\bin\Debug\net10.0-windows\Gráfico de Bolhas.exe
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Gráfico de Bolhas\bin\Debug\net10.0-windows\Gráfico de Bolhas.deps.json
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Gráfico de Bolhas\bin\Debug\net10.0-windows\Gráfico de Bolhas.runtimeconfig.json
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Gráfico de Bolhas\bin\Debug\net10.0-windows\Gráfico de Bolhas.dll
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Gráfico de Bolhas\bin\Debug\net10.0-windows\Gráfico de Bolhas.pdb
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Gráfico de Bolhas\obj\Debug\net10.0-windows\Gráfico de Bolhas.GeneratedMSBuildEditorConfig.editorconfig
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Gráfico de Bolhas\obj\Debug\net10.0-windows\Gráfico de Bolhas.AssemblyInfoInputs.cache
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Gráfico de Bolhas\obj\Debug\net10.0-windows\Gráfico de Bolhas.AssemblyInfo.cs
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Gráfico de Bolhas\obj\Debug\net10.0-windows\Gráfico de Bolhas.csproj.CoreCompileInputs.cache
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Gráfico de Bolhas\obj\Debug\net10.0-windows\Gráfico de Bolhas.dll
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Gráfico de Bolhas\obj\Debug\net10.0-windows\refint\Gráfico de Bolhas.dll
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Gráfico de Bolhas\obj\Debug\net10.0-windows\Gráfico de Bolhas.pdb
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Gráfico de Bolhas\obj\Debug\net10.0-windows\Gráfico de Bolhas.genruntimeconfig.cache
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Gráfico de Bolhas\obj\Debug\net10.0-windows\ref\Gráfico de Bolhas.dll
